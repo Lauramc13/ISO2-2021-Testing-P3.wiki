@@ -16,8 +16,16 @@ Hemos realizado este proceso para todos los condicionales, obteniendo un 100% de
 
 ![alt text](https://github.com/Lauramc13/ISO2-2022-Testing-P3/blob/main/FOTOS%20REPORT/surefireTests.PNG?raw=true "TEST CASES")
 
-Además, hemos añadido al index cierta información adicional, en la pantalla inicial, en el About, se ha añadido a que se dedica la empresa, y un hiper vinculo en la parte inferior izquierda que lleva a la ESI. También, se ha añadido la información del equipo, nombres completos, dirección de correo y rol que ha desempeñado.
+Además, hemos añadido al index cierta información adicional, en la pantalla inicial, en el About, se ha añadido a que se dedica la empresa, y un hiper vinculo en la parte inferior derecha que lleva a la ESI. También, se ha añadido la información del equipo, nombres completos, dirección de correo y rol que ha desempeñado.
 
 ![alt text](https://github.com/Lauramc13/ISO2-2022-Testing-P3/blob/main/FOTOS%20REPORT/About.PNG?raw=true "ABOUT")
 
 ![alt text](https://github.com/Lauramc13/ISO2-2022-Testing-P3/blob/main/FOTOS%20REPORT/Team.PNG?raw=true "TEAM")
+
+También hemos añadido información al Project Summary, el nombre del proyecto, una descripción del mismo, el nombre de la escuela y un enlace al misma e información sobre el grupo.
+
+![alt text](https://github.com/Lauramc13/ISO2-2022-Testing-P3/blob/main/FOTOS%20REPORT/Resumen.PNG?raw=true "TEAM")
+
+Por ultimo encontramos el Sufire Report, donde vemos el numero de test, la tasa de acierto, el tiempo que ha tardado, etc.
+
+![alt text](https://github.com/Lauramc13/ISO2-2022-Testing-P3/blob/main/FOTOS%20REPORT/Surefire1.PNG?raw=true "SUFIRE REPORT")
