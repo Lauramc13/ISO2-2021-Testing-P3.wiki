@@ -40,4 +40,4 @@ Por ultimo encontramos el Sufire Report, donde vemos el numero de test, la tasa 
 
 ![alt text](https://github.com/Lauramc13/ISO2-2022-Testing-P3/blob/main/FOTOS%20REPORT/Surefire1.PNG?raw=true "SUFIRE REPORT")
 
-Con esto queda concluida esta practica habiendo comprobado todo el código y observando que funciona correctamente.
+Con esto queda concluida esta practica habiendo comprobado todo el código y observando que funciona correctamente. En la carpeta eclipse-workspace2/Testing se encuentra el proyecto Maven con todo lo necesario para que este funcione incluidos los códigos y los test, y en la carpeta FOTOS REPORT se encuentran todas las imagenes adjuntas a esta wiki.
