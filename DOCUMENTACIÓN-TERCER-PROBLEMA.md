@@ -7,7 +7,15 @@ Una vez instalado lo necesario vamos a crear proyecto Maven, donde se nos genera
 
 Para poder generar el código con las funcionalidades pedidas se siguió el enunciado propuesto, en nuestro caso se nos otorgaban 3 tablas por lo que dividimos el código en 3 métodos donde el 3 llamaba a los dos primeros para poder funcionar. Se trata de unas tablas que nos permitían evaluar distintos aspectos de una empresa y asignarles un nivel de calidad. Para realizar las tablas hemos usado numerosos condicionales, de esta forma asignamos un valor a unos rangos que toman los parámetros de entrada.
 
-Una vez hecho el código pasamos a programar los test. Para poder comprobar si esta funcionando bien el código se debe evaluar una condición verdadera y una falsa y ver que los resultados obtenidos son iguales a los resultados esperados. Como ya henos comentado muchos de los condicionales son rangos, por ejemplo, x>10 y x<20 entonces se deben comprobar verdadero y falso para cada uno, pero al ser un rango, hay condiciones que coinciden. Para el ejemplo, debemos probar un valor menor a 10, lo que hace falso esa parte del condicional, un valor mayor a 10, que si observamos, podemos poner uno menor a 20 y hacer tanto verdadero el mayor a 10 y menor el menor a 20, y un valor mayor a 20 con lo que haríamos falso el menor a 20. Con 3 pruebas comportaríamos el condicional. Por cada comprobación que queramos hacer, por ejemplo valor menos que diez, creamos un método y con la función assertEquals(valorEsperado,valorObtenido) evalúa que coinciden ambos valores.
+Una vez hecho el código pasamos a programar los test. Para poder comprobar si esta funcionando bien el código se debe evaluar una condición verdadera y una falsa y ver que los resultados obtenidos son iguales a los resultados esperados. Como ya henos comentado muchos de los condicionales son rangos, por ejemplo, x>10 y x<20 entonces se deben comprobar verdadero y falso para cada uno, pero al ser un rango, hay condiciones que coinciden. Para el ejemplo, debemos probar un valor menor a 10, lo que hace falso esa parte del condicional, un valor mayor a 10, que si observamos, podemos poner uno menor a 20 y hacer tanto verdadero el mayor a 10 y menor el menor a 20, y un valor mayor a 20 con lo que haríamos falso el menor a 20. Con 3 pruebas comportaríamos el condicional. Por cada comprobación que queramos hacer, por ejemplo valor menos que diez, creamos un método y con la función assertEquals(valorEsperado,valorObtenido) evalúa que coinciden ambos valores. En la siguientes fotos vemos uno de los condicionales del código, y los test que hemos realizado para comprobarlo. 
+
+CONDICIONAL
+
+![alt text](https://github.com/Lauramc13/ISO2-2022-Testing-P3/blob/main/FOTOS%20REPORT/condicional.png?raw=true "CONDICIONAL")
+
+TESTS CONDICIONAL
+
+![alt text](https://github.com/Lauramc13/ISO2-2022-Testing-P3/blob/main/FOTOS%20REPORT/testcondicional.png?raw=true "TESTS CONDICIONAL")
 
 ## RESULTADOS
 Hemos realizado el proceso anteriormente explicado para todos los condicionales, obteniendo un 100% de cobertura tanto en el código en general como en el main como podemos apreciar en las dos primeras imágenes. En la ultima imagen podemos ver todos los casos de test.
@@ -31,3 +39,5 @@ También hemos añadido información al Project Summary, el nombre del proyecto,
 Por ultimo encontramos el Sufire Report, donde vemos el numero de test, la tasa de acierto, el tiempo que ha tardado, etc.
 
 ![alt text](https://github.com/Lauramc13/ISO2-2022-Testing-P3/blob/main/FOTOS%20REPORT/Surefire1.PNG?raw=true "SUFIRE REPORT")
+
+Con esto queda concluida esta practica habiendo comprobado todo el código y observando que funciona correctamente.
